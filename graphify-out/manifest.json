@@ -58,5 +58,29 @@
     "seen": 1797568036.042905,
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional.md": {
+    "mtime": 1797568485.323132,
+    "seen": 1797568522.1582053,
+    "ast_hash": "2eef1f17e8ef691824061fa9072bba1c",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md": {
+    "mtime": 1797568485.7843952,
+    "seen": 1797568522.1582136,
+    "ast_hash": "cc968f2eb8c3c318644413995bfe3bfa",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1797568505.8187807,
+    "seen": 1797568522.15822,
+    "ast_hash": "0c312d7cbd1b942edf3c14152c8337da",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1797568486.1109428,
+    "seen": 1797568522.1582263,
+    "ast_hash": "c91a39ac3e6f4b2e032ad20c4b604d31",
+    "semantic_hash": ""
   }
 }
