@@ -1,8 +1,8 @@
 {
   "README.md": {
-    "mtime": 1797563062.5670447,
-    "seen": 1797563204.8294387,
-    "ast_hash": "932c624afb2d82c4c507c5a553cbe66c",
+    "mtime": 1797567704.2098868,
+    "seen": 1797567715.730589,
+    "ast_hash": "fed045e4be1f656d909e4611c97b6189",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797563063.177223,
-    "seen": 1797563204.8294647,
-    "ast_hash": "2b143b5364cf2172b7f6dfd0d16f560c",
+    "mtime": 1797567704.4957845,
+    "seen": 1797567715.730613,
+    "ast_hash": "12551e79aff0f443b05c046ca5bc4ac1",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -33,6 +33,12 @@
     "mtime": 1797563063.864781,
     "seen": 1797563204.8294835,
     "ast_hash": "ddd64f767393bf5cdc6e651f447296d7",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/PROPUESTA_ENTREGA_01.md": {
+    "mtime": 1797567703.929091,
+    "seen": 1797567715.7306082,
+    "ast_hash": "acd3ede0c9b78948d3c9a0480b74fa8d",
     "semantic_hash": ""
   }
 }

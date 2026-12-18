@@ -4,7 +4,7 @@ Repositorio del proyecto para la **Guía de Prácticas #01** de la asignatura **
 
 ## Estado del Proyecto
 
-- **Empresa / organización del caso de estudio:** *Aún no definida* (pendiente de elegir una organización real o ficticia).
+- **Empresa / organización del caso de estudio:** **GAD Municipal del Cantón Camilo Ponce Enríquez** (Provincia del Azuay, Ecuador) — Opción C: institución real con datos públicos ([Portal web](https://www.camiloponce.gob.ec/camiloponce2020/) | [LOTAIP Transparencia 2025](https://www.camiloponce.gob.ec/camiloponce2020/index.php/lotaip/transparencia-2025)).
 - **Guía oficial PDF:** Pendiente de colocar en [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](./guia/Guia_Practicas_01_Seguridad_Informatica.pdf) para completar el análisis detallado de las 9 secciones.
 - **Estructura incremental:** Configurada en [`entregas/`](./entregas/README.md) para 4 entregas parciales.
 - **Memoria persistente:** Configurada con **Graphify** en [`graphify-out/`](./graphify-out/GRAPH_REPORT.md).
