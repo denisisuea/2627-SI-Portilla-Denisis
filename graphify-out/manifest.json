@@ -1,8 +1,8 @@
 {
   "README.md": {
-    "mtime": 1797567704.2098868,
-    "seen": 1797567715.730589,
-    "ast_hash": "fed045e4be1f656d909e4611c97b6189",
+    "mtime": 1797567942.7996874,
+    "seen": 1797568036.0428047,
+    "ast_hash": "a3ecb0ddec46562d35ca7bef9328e172",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -51,6 +51,12 @@
     "mtime": 1797567802.3262453,
     "seen": 1797567816.9752636,
     "ast_hash": "3ba2eb8e0ad8e07739938bd5e4f0a870",
+    "semantic_hash": ""
+  },
+  "guia/Guia_Practicas_01_Seguridad_Informatica.pdf": {
+    "mtime": 1797561291.136382,
+    "seen": 1797568036.042905,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": ""
   }
 }
