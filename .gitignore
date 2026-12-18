@@ -1,0 +1,19 @@
+# Graphify local cache and temporary files
+graphify-out/cache/
+*.graphify-sidecar*
+.graphify_tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
