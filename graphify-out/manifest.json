@@ -40,5 +40,17 @@
     "seen": 1797567715.7306082,
     "ast_hash": "acd3ede0c9b78948d3c9a0480b74fa8d",
     "semantic_hash": ""
+  },
+  "guia/INSTRUCCIONES_BASE_ESTUDIANTES.md": {
+    "mtime": 1797567802.1265292,
+    "seen": 1797567816.9752586,
+    "ast_hash": "7e72e7bcc328b94bf54734672babd5b0",
+    "semantic_hash": ""
+  },
+  "guia/INSTRUCCIONES_ENTREGA_01_ESTUDIANTES.md": {
+    "mtime": 1797567802.3262453,
+    "seen": 1797567816.9752636,
+    "ast_hash": "3ba2eb8e0ad8e07739938bd5e4f0a870",
+    "semantic_hash": ""
   }
 }
