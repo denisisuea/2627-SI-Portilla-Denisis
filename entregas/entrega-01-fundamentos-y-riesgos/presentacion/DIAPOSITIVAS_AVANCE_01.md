@@ -9,6 +9,7 @@ size: 16:9
 ## Entrega 01 — Fundamentos, Entorno Organizacional y Gestión de Riesgos
 
 - **Institución:** Universidad Estatal Amazónica (UEA)
+- **Integrantes:** Portilla Denisis, Ramirez Jorge
 - **Caso de estudio:** GAD Municipal del Cantón Camilo Ponce Enríquez (Azuay)
 - **Alcance:** Secciones 1, 2 y 3 (entregable documental, sin pruebas activas)
 - **Fecha:** 20 de diciembre de 2026

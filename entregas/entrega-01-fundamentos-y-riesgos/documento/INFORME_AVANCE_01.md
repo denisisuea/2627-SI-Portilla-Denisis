@@ -10,7 +10,7 @@
 | **Carrera / Unidad** | Ingeniería en Telecomunicaciones e Informática — Unidad Profesional |
 | **Asignatura** | Seguridad Informática (`UEA-L-UFPTI-015`) |
 | **Práctica** | Guía de Prácticas #01 — Entrega 01 (Secciones 1, 2 y 3) |
-| **Estudiante(s)** | Portilla Denisis *(completar si trabaja en equipo en el EVA)* |
+| **Estudiante(s)** | Portilla Denisis, Ramirez Jorge |
 | **Caso de estudio** | GAD Municipal del Cantón Camilo Ponce Enríquez (Azuay, Ecuador) — Opción C |
 | **Fecha** | 20 de diciembre de 2026 |
 
