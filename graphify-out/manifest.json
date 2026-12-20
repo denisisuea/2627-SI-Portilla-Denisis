@@ -1,8 +1,8 @@
 {
   "README.md": {
-    "mtime": 1797567942.7996874,
-    "seen": 1797568036.0428047,
-    "ast_hash": "a3ecb0ddec46562d35ca7bef9328e172",
+    "mtime": 1797736953.0975828,
+    "seen": 1797736994.062284,
+    "ast_hash": "e60c2bb3131553a78d00e43a70b22d9b",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797567704.4957845,
-    "seen": 1797567715.730613,
-    "ast_hash": "12551e79aff0f443b05c046ca5bc4ac1",
+    "mtime": 1797736952.8234518,
+    "seen": 1797736994.0623085,
+    "ast_hash": "7d1e78abf3b0a9c0577f1e2f0dee5c25",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -81,6 +81,30 @@
     "mtime": 1797568486.1109428,
     "seen": 1797568522.1582263,
     "ast_hash": "c91a39ac3e6f4b2e032ad20c4b604d31",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
+    "mtime": 1797736920.2694144,
+    "seen": 1797736994.0623128,
+    "ast_hash": "dd42799c423682411657246d32c6cd96",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
+    "mtime": 1797736898.1395462,
+    "seen": 1797736994.062331,
+    "ast_hash": "95d06522d5aa52aa8f76c0b7f863dd98",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md": {
+    "mtime": 1797736939.9665613,
+    "seen": 1797736994.0623388,
+    "ast_hash": "eabe470c7c80cb92a08e9f4925eb256a",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
+    "mtime": 1797736939.5505385,
+    "seen": 1797736994.0623424,
+    "ast_hash": "d08900728e42bacefa224413f9cde366",
     "semantic_hash": ""
   }
 }

@@ -23,9 +23,9 @@ Repositorio del proyecto para la **Guía de Prácticas #01** de la asignatura **
 
 ## Checklist de las 9 Secciones de la Guía
 
-- [ ] **1. Caracterización del entorno organizacional y activos de información** *(Entrega 01)*
-- [ ] **2. Análisis de fundamentos, modelos y estándares de seguridad informática** *(Entrega 01)*
-- [ ] **3. Gestión del riesgo, amenazas y vulnerabilidades** *(Entrega 01)*
+- [x] **1. Caracterización del entorno organizacional y activos de información** *(Entrega 01)*
+- [x] **2. Análisis de fundamentos, modelos y estándares de seguridad informática** *(Entrega 01)*
+- [x] **3. Gestión del riesgo, amenazas y vulnerabilidades** *(Entrega 01)*
 - [ ] **4. Seguridad para sistemas web** *(Entrega 02)*
 - [ ] **5. Seguridad en bases de datos** *(Entrega 03)*
 - [ ] **6. Seguridad en redes LAN e inalámbricas** *(Entrega 04)*
